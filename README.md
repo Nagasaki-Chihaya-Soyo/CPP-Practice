@@ -47,24 +47,14 @@ clang-quickstart/
 
 [clang-tidy 文档](https://clang.llvm.org/extra/clang-tidy/)
 
-## 三、  常见问题
-
-[Cloud Studio（云端 IDE） | Cloud Studio](https://ide.cloud.tencent.com/docs/)
-
-[Cloud Studio 帮助文档](https://docs.qq.com/aio/DRUFZcHVvZlJuY3l2?p=1QOiTiIR9g0KMJneBDyfgM)
-
-[Cloud Studio（云端 IDE） 常见问题-文档中心-腾讯云](https://cloud.tencent.com/document/product/1039/33505)
-
-## 帮助和支持
-
-##### 欢迎加入Cloud Studio用户反馈群
-
-当您遇到问题需要处理时，您可以直接通过到扫码进入Cloud Studio用户群进行提问.
-
-- 腾讯云工程师实时群内答疑
-
-- 扫码入群可先享受产品上新功能
-
-- 更多精彩活动群内优享
+## 三、帮助和支持
+### 1. Cloud Studio 相关支持
+- [Cloud Studio 帮助文档](https://cloudstudio.net/docs/)
+- [本模板已内置 腾讯云智能编码工具CodeBuddy Code, 点击查看使用文档](https://cloudstudio.net/docs/guide/code_editing/productivity_plugin/codebuddycode/)
+### 2. 用户反馈群
+扫码加入 Cloud Studio 用户反馈群，获取实时技术支持：
+- 腾讯云工程师群内答疑，解决环境与训练问题；
+- 优先体验产品上新功能，获取专属活动通知；
+- 与其他开发者交流 LoRA 训练经验与技巧。
 
 <img title="" src="img/qr-code.png" alt="qr-code.png" width="270">
